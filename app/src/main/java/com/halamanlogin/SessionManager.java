@@ -1,4 +1,4 @@
-package com.antigravity.halamanlogin;
+package com.halamanlogin;
 
 import android.content.Context;
 import android.content.SharedPreferences;

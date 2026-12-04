@@ -1,4 +1,4 @@
-package com.antigravity.halamanlogin;
+package com.halamanlogin;
 
 import org.junit.Test;
 

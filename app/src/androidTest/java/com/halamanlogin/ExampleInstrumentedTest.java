@@ -1,4 +1,4 @@
-package com.antigravity.halamanlogin;
+package com.halamanlogin;
 
 import android.content.Context;
 
@@ -21,6 +21,6 @@ public class ExampleInstrumentedTest {
     public void useAppContext() {
         // Context of the app under test.
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
-        assertEquals("com.antigravity.halamanlogin", appContext.getPackageName());
+        assertEquals("com.halamanlogin", appContext.getPackageName());
     }
 }

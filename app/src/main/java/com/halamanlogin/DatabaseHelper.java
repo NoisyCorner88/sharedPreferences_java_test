@@ -1,4 +1,4 @@
-package com.antigravity.halamanlogin;
+package com.halamanlogin;
 
 import android.content.ContentValues;
 import android.content.Context;

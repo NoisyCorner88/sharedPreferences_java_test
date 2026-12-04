@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.antigravity.halamanlogin"
+    namespace = "com.halamanlogin"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.antigravity.halamanlogin"
+        applicationId = "com.halamanlogin"
         minSdk = 29
         targetSdk = 37
         versionCode = 1
