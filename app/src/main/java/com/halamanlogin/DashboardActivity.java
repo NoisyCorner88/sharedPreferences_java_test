@@ -16,6 +16,7 @@ public class DashboardActivity extends BaseActivity {
             asked = b.getBoolean("asked");
             picking = b.getBoolean("picking");
         }
+        findViewById(R.id.menu_barang).setOnClickListener(v -> go(BarangActivity.class, false));
         findViewById(R.id.submit).setOnClickListener(v -> go(EditProfileActivity.class, false));
         findViewById(R.id.link).setOnClickListener(v -> {
             session.logout();

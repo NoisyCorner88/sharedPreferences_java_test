@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="6dp"
+            android:text="Kode barang"
+            android:textColor="#241633"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/barang_kode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/inv_input"
+            android:hint="Contoh: BRG001"
+            android:inputType="textCapCharacters"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:singleLine="true"
+            android:textColor="#241633"
+            android:textColorHint="#82768C" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="6dp"
+            android:text="Nama barang"
+            android:textColor="#241633"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/barang_nama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/inv_input"
+            android:hint="Contoh: Laptop"
+            android:inputType="textCapSentences"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:singleLine="true"
+            android:textColor="#241633"
+            android:textColorHint="#82768C" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="6dp"
+            android:text="Stok"
+            android:textColor="#241633"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/barang_stok"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/inv_input"
+            android:hint="0"
+            android:inputType="number"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:singleLine="true"
+            android:textColor="#241633"
+            android:textColorHint="#82768C" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="6dp"
+            android:text="Harga (rupiah)"
+            android:textColor="#241633"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/barang_harga"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/inv_input"
+            android:hint="0"
+            android:inputType="number"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:singleLine="true"
+            android:textColor="#241633"
+            android:textColorHint="#82768C" />
+    </LinearLayout>
+</ScrollView>

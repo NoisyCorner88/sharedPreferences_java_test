@@ -88,6 +88,22 @@
             android:textSize="15sp" />
 
         <Button
+            android:id="@+id/menu_barang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_primary"
+            android:backgroundTint="@null"
+            android:drawableStart="@drawable/ic_barang_white"
+            android:drawablePadding="12dp"
+            android:minHeight="52dp"
+            android:padding="16dp"
+            android:text="Kelola Data Barang"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
+
+        <Button
             android:id="@+id/link"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
